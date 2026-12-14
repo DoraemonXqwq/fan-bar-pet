@@ -1,0 +1,319 @@
+{
+ "char": {
+  "w": 328,
+  "h": 670,
+  "frames": [
+   {
+    "file": "frames/f0.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f1.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f2.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f3.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f4.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f5.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f6.bin",
+    "w": 328,
+    "h": 670
+   },
+   {
+    "file": "frames/f7.bin",
+    "w": 328,
+    "h": 670
+   }
+  ]
+ },
+ "bubbles": [
+  {
+   "text": "叫我干嘛呀？",
+   "file": "bubbles/b0.bin",
+   "w": 224,
+   "h": 77
+  },
+  {
+   "text": "今天也要一起喝一杯吗？",
+   "file": "bubbles/b1.bin",
+   "w": 374,
+   "h": 78
+  },
+  {
+   "text": "哼，看什么看。",
+   "file": "bubbles/b2.bin",
+   "w": 254,
+   "h": 77
+  },
+  {
+   "text": "我可不是好惹的哦。",
+   "file": "bubbles/b3.bin",
+   "w": 314,
+   "h": 77
+  },
+  {
+   "text": "有点无聊……陪我玩会儿？",
+   "file": "bubbles/b4.bin",
+   "w": 392,
+   "h": 78
+  },
+  {
+   "text": "喂，别一直戳我啦。",
+   "file": "bubbles/b5.bin",
+   "w": 314,
+   "h": 78
+  },
+  {
+   "text": "这瓶，我要了。",
+   "file": "bubbles/b6.bin",
+   "w": 254,
+   "h": 77
+  },
+  {
+   "text": "你手气不错嘛。",
+   "file": "bubbles/b7.bin",
+   "w": 254,
+   "h": 78
+  },
+  {
+   "text": "嘿嘿，被我发现了吧。",
+   "file": "bubbles/b8.bin",
+   "w": 344,
+   "h": 78
+  },
+  {
+   "text": "别走那么快，等我一下。",
+   "file": "bubbles/b9.bin",
+   "w": 374,
+   "h": 78
+  },
+  {
+   "text": "下次还敢不敢赌？",
+   "file": "bubbles/b10.bin",
+   "w": 284,
+   "h": 77
+  },
+  {
+   "text": "唔……今天状态不太好。",
+   "file": "bubbles/b11.bin",
+   "w": 362,
+   "h": 77
+  },
+  {
+   "text": "再来一局怎么样？",
+   "file": "bubbles/b12.bin",
+   "w": 284,
+   "h": 77
+  },
+  {
+   "text": "我可是很擅长这个的。",
+   "file": "bubbles/b13.bin",
+   "w": 344,
+   "h": 79
+  }
+ ],
+ "voices": {
+  "greet": [
+   "BATTLE_WIN_PHASE010_040.wav",
+   "BAR_F_START010_PHASE000_010.wav",
+   "BATTLE_WIN_PHASE010_020.wav"
+  ],
+  "click": [
+   "BATTLE_B-CONFIRM_PHASE000_020.wav",
+   "BATTLE_D-TRICK_PHASE020_010.wav",
+   "BATTLE_D-TRICK_PHASE020_030.wav",
+   "BATTLE_B-CONFIRM_PHASE020_000.wav",
+   "BATTLE_B-CHOICE_PHASE000_040.wav",
+   "BATTLE_B-CONFIRM_PHASE020_010.wav",
+   "BATTLE_B-CHOICE_PHASE000_050.wav",
+   "BATTLE_B-CONFIRM_PHASE040_020.wav",
+   "BATTLE_D-TRICK_PHASE040_030.wav",
+   "BATTLE_B-CHOICE_PHASE000_000.wav"
+  ],
+  "cheer": [
+   "BATTLE_TRICK_PUKEYKISS_000_.wav",
+   "BATTLE_CHEERS_PHASE040_030.wav",
+   "BATTLE_CHEERS_PHASE000_030.wav",
+   "BATTLE_CHEERS_PHASE040_000.wav",
+   "BATTLE_CHEERS_PHASE020_000.wav",
+   "BATTLE_CHEERS_PHASE020_050.wav"
+  ],
+  "win": [
+   "BATTLE_WIN_PHASE010_040.wav",
+   "BATTLE_WIN_PHASE000_000.wav",
+   "BATTLE_D-HIGH_PHASE000_000.wav",
+   "BATTLE_WIN_PHASE010_020.wav",
+   "BATTLE_WIN_PHASE040_000.wav"
+  ],
+  "talk": [
+   "BAR_TALK_PHASE000_140_000.wav",
+   "BAR_TALK_CHALLENGE_010_000.wav",
+   "BAR_TALK_PHASE000_000_010.wav",
+   "BAR_TALK_CHALLENGE_101_000.wav",
+   "BAR_TALK_PHASE010_070_000.wav",
+   "BAR_TALK_CHALLENGE_089_010.wav",
+   "BAR_TALK_CHALLENGE_083_000.wav",
+   "BAR_TALK_CHALLENGE_101_010.wav",
+   "BAR_TALK_CHALLENGE_086_010.wav",
+   "BAR_TALK_PHASE000_060_000.wav",
+   "BAR_TALK_CHALLENGE_030_010.wav",
+   "BAR_TALK_CHALLENGE_086_000.wav"
+  ]
+ },
+ "views": {
+  "idle": {
+   "frames": [
+    "views/idle/f00.bin",
+    "views/idle/f01.bin",
+    "views/idle/f02.bin",
+    "views/idle/f03.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 5.0,
+   "loop": true
+  },
+  "fidget": {
+   "frames": [
+    "views/fidget/f00.bin",
+    "views/fidget/f01.bin",
+    "views/fidget/f02.bin",
+    "views/fidget/f03.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 6.0,
+   "loop": false
+  },
+  "lean": {
+   "frames": [
+    "views/lean/f00.bin",
+    "views/lean/f01.bin",
+    "views/lean/f02.bin",
+    "views/lean/f03.bin",
+    "views/lean/f04.bin",
+    "views/lean/f05.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 7.0,
+   "loop": false
+  },
+  "nod": {
+   "frames": [
+    "views/nod/f00.bin",
+    "views/nod/f01.bin",
+    "views/nod/f02.bin",
+    "views/nod/f03.bin",
+    "views/nod/f04.bin",
+    "views/nod/f05.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 9.0,
+   "loop": false
+  },
+  "sip": {
+   "frames": [
+    "views/sip/f00.bin",
+    "views/sip/f01.bin",
+    "views/sip/f02.bin",
+    "views/sip/f03.bin",
+    "views/sip/f04.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 7.0,
+   "loop": false
+  },
+  "cheer": {
+   "frames": [
+    "views/cheer/f00.bin",
+    "views/cheer/f01.bin",
+    "views/cheer/f02.bin",
+    "views/cheer/f03.bin",
+    "views/cheer/f04.bin",
+    "views/cheer/f05.bin",
+    "views/cheer/f06.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 9.0,
+   "loop": false
+  },
+  "turn": {
+   "frames": [
+    "views/turn/f00.bin",
+    "views/turn/f01.bin",
+    "views/turn/f02.bin",
+    "views/turn/f03.bin",
+    "views/turn/f04.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 5.5,
+   "loop": false
+  },
+  "shy": {
+   "frames": [
+    "views/shy/f00.bin",
+    "views/shy/f01.bin",
+    "views/shy/f02.bin",
+    "views/shy/f03.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 4.2,
+   "loop": false
+  },
+  "hooray": {
+   "frames": [
+    "views/hooray/f00.bin",
+    "views/hooray/f01.bin",
+    "views/hooray/f02.bin",
+    "views/hooray/f03.bin",
+    "views/hooray/f04.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 10.0,
+   "loop": false
+  },
+  "sleep": {
+   "frames": [
+    "views/sleep/f00.bin",
+    "views/sleep/f01.bin",
+    "views/sleep/f02.bin"
+   ],
+   "w": 700,
+   "h": 560,
+   "fps": 1.6,
+   "loop": true
+  }
+ },
+ "scene": {
+  "bar": true,
+  "w": 700,
+  "h": 560,
+  "counterTop": 418
+ }
+}
