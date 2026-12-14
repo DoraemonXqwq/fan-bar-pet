@@ -1,0 +1,8 @@
+# 本地/个人设置，不进仓库
+settings.json
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
